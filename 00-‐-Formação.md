@@ -19,6 +19,14 @@ Etapa 1 - Curso de Transporte Coletivo <br>
 Etapa 2 - Prova teórica Transporte Coletivo <br>
 Etapa 3 - Solicitar EAR (Autorização para exercer atividade remunerada) <br>
 
+03 - Incluir/solicitar EAR na CNH 
+
+[DOCUMENTAÇÃO DAS ETAPAS](https://www.poupatempo.sp.gov.br/carta/8F78A714-834C-4B4F-971F-98BE9AB0A084) <br>
+
+Etapa 1 - Clique no botão "Iniciar serviço" e realize o login <br>
+Etapa 2 - Avaliação psicológica <br>
+Etapa 3 - Acompanhe a emissão da sua CNH <br>
+
 **Outros**
 
 ????
