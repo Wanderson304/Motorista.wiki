@@ -8,6 +8,7 @@ Etapa 3 - Faça o exame médico <br>
 Etapa 4 - Curso Prático <br>
 Etapa 5 - Agende e realize a prova prática <br>
 Etapa 6 - Acompanhe a emissão da sua CNH <br>
+
 02 - Curso Especializado de Transporte Coletivo <br> 
 
 **Outros**
