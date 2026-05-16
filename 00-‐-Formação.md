@@ -17,6 +17,7 @@ Etapa 6 - Acompanhe a emissão da sua CNH <br>
 
 Etapa 1 - Curso de Transporte Coletivo <br>
 Etapa 2 - Prova teórica Transporte Coletivo <br>
+Etapa 3 - Solicitar EAR (Autorização para exercer atividade remunerada) <br>
 
 **Outros**
 
