@@ -12,5 +12,6 @@
 [DICAS PRA FAZER O TESTE EM ONIBUS SCANIA RODOVIÁRIO!!!](https://www.youtube.com/watch?v=wyZWjb61_6Q) <br>
 [TESTE PRÁTICO DE MOTORISTA PART TEORICA](https://www.youtube.com/watch?v=ap6MahcZzN4) <br>
 [DICAS DE COMO FAZER UM BOM TESTE DE DIREÇÃO EM ÔNIBUS](https://www.youtube.com/watch?v=kT4GfDcm2O8) <br>
+[Treinamento na garagem - Manobra entre os cones - Marcopolo G8 e G7](https://www.youtube.com/watch?v=pa3xRpBKDOo) <br>
 
 
