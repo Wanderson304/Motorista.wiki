@@ -2,6 +2,7 @@
 
 [Dicas para teste ônibus rodoviário | Parte 1](https://www.youtube.com/watch?v=BmrEd_HEuD4) <br>
 [Dicas para teste ônibus rodoviário | Parte 2](https://www.youtube.com/watch?v=n_5YCjA8jdg) <br>
+[Dicas para teste ônibus rodoviário | Parte 3](https://www.youtube.com/watch?v=4WOAHO6GccA) <br>
 
 [Teste motorista ônibus rodoviário](https://www.youtube.com/watch?v=VQWpXiRdhYs) <br>
 [DICAS PRA FAZER O TESTE EM ONIBUS SCANIA RODOVIÁRIO!!!](https://www.youtube.com/watch?v=wyZWjb61_6Q) <br>
