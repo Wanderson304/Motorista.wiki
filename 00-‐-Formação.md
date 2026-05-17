@@ -11,7 +11,7 @@ Status: ❌ ⏳ ✔️
 [DOCUMENTAÇÃO DAS ETAPAS](https://www.poupatempo.sp.gov.br/carta/5DA3D5FE-A46E-4757-83CD-3482614564D6) <br>
 
 Etapa 1 - [Faça o exame toxicológico](https://github.com/Wanderson304/Motorista/wiki/08-%E2%80%90-Exames) - ⏳ <br>
-Etapa 2 - Solicite a mudança de categoria ❌<br>
+Etapa 2 - [Solicite a mudança de categoria](https://www.poupatempo.sp.gov.br/carta/5DA3D5FE-A46E-4757-83CD-3482614564D6) ❌<br>
 Etapa 3 - [Faça o exame médico - Psicotécnico](https://github.com/Wanderson304/Motorista/wiki/08-%E2%80%90-Exames) ❌ <br>
 Etapa 4 - Curso Prático ❌ <br>
 Etapa 5 - Agende e realize a prova prática ❌ <br>
