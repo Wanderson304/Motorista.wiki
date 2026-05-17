@@ -1,7 +1,6 @@
 **Matérias**
 
-???? <br>
-???? <br>
+Obs. Essa etapa não é obrigatória para mudar de categoria, porem é bom ter o conhecimento para testes nas empresas <br>
 
 **Módulo 01 - Legislação de trânsito (CTB)**
 
