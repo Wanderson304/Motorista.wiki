@@ -38,5 +38,6 @@
 
 **Simulado prova geral**
 
+[SÉRIE DE PROVAS DETRAN 2023 - Simulado DETRAN 2023 com NOVAS QUESTÕES](https://www.youtube.com/watch?v=z7BlXFKWOeA&list=PL5jp_ynutHcbHmkdkS93686loex6yWByq) <br>
 [NOVAS QUESTÕES SIMULADO do DETRAN 2026. SIMULADÃO DETRAN 2026](https://www.youtube.com/watch?v=LrMENyWKTKI) <br>
 [SÉRIE DE PROVAS DETRAN 2026 - Simulado DETRAN 2026 com NOVAS QUESTÕES](https://www.youtube.com/watch?v=GN6vkwb4Sqg&list=PL5jp_ynutHcbPNpflNOJ5rL2LzotROzsX) <br>
