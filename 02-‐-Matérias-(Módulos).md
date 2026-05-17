@@ -42,3 +42,4 @@
 [NOVAS QUESTÕES SIMULADO do DETRAN 2026. SIMULADÃO DETRAN 2026](https://www.youtube.com/watch?v=LrMENyWKTKI) <br>
 [SÉRIE DE PROVAS DETRAN 2026 - Simulado DETRAN 2026 com NOVAS QUESTÕES](https://www.youtube.com/watch?v=GN6vkwb4Sqg&list=PL5jp_ynutHcbPNpflNOJ5rL2LzotROzsX) <br>
 [SÉRIE PROVA DETRAN 2026 - Simulado DETRAN 2026 com NOVAS QUESTÕES](https://www.youtube.com/watch?v=GN6vkwb4Sqg&list=PL5jp_ynutHcbDJ0Q__ZbkPUdpmKpb8nWW) <br>
+[Simulado Detran Oficial - 30 Questões de uma Prova Real](https://www.youtube.com/watch?v=aS3BxfAen-A&list=PLe8yNCAQGI11jX6Q5EJyKlMtwAlJgodAP) <br>
