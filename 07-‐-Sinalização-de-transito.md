@@ -3,6 +3,7 @@
 [Como DECORAR as PLACAS DE TRÂNSITO](https://www.youtube.com/watch?v=qYmOm93NfWE) <br>
 [TODAS as PLACAS de REGULAMENTAÇÃO de TRÂNSITO EXPLICADAS!](https://www.youtube.com/watch?v=F1TQszrkuV8) <br>
 [TODAS as PLACAS de ADVERTÊNCIA de TRÂNSITO EXPLICADAS!](https://www.youtube.com/watch?v=cPqramkhrE8) <br>
+[Como DECORAR as PLACAS DE TRÂNSITO - ADVERTÊNCIA](https://www.youtube.com/watch?v=LwSoDvL62YI) <br>
 
 **Testes**
 
