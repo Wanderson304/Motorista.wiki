@@ -1,5 +1,7 @@
 **Onibus moelo Marcopolo G8**
 
+[Manuais](https://onibus.marcopolo.com.br/central-de-downloads?name=&product=any&type=manuais) <br>
+
 [COMO É DIRIGIR O NOVO MARCOPOLO G8 DA TOCANTINS TRANSPORTES](https://www.youtube.com/watch?v=XN1xaRIJyBs) <br>
 [Marcopolo G8 - Todos os botões do painel e Multimídia em detalhes](https://www.youtube.com/watch?v=X1FzxSCbqAI) <br>
 [Tudo sobre funcionalidades do painel Marcopolo G8!](https://www.youtube.com/watch?v=0FCYOE3aU28) <br>
