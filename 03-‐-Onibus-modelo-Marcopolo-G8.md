@@ -11,6 +11,9 @@
 
 [NOVO MARCOPOLO G8 PARADISO 1800 DD- CABINE DO MOTORISTA - SCANIA BUS](https://www.youtube.com/watch?v=zRz50ejjmvo) <br>
 [Painel Marcopolo DD 1800 G8](https://www.youtube.com/watch?v=re5bNrhOeKY) <br>
+[Marcopolo G8 - Todos os botões do painel e Multimídia em detalhes](https://www.youtube.com/watch?v=X1FzxSCbqAI&t=81s) <br>
+[Marcopolo G8 Paradiso 1200 2026 - Todos os botões do painel - EP 59/25](https://www.youtube.com/watch?v=FMdHlRduIxw) <br>
+[Para que serve cada botão no painel do Marcopolo G8 1800 DD](https://www.youtube.com/watch?v=aIe1uejPUAM&t=34s) <br>
 
 **Testes**
 
