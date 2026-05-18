@@ -7,6 +7,10 @@
 [Tudo sobre funcionalidades do painel Marcopolo G8!](https://www.youtube.com/watch?v=0FCYOE3aU28) <br>
 [Para que serve cada botão no painel do Marcopolo G8 1800 DD](https://www.youtube.com/watch?v=aIe1uejPUAM) <br>
 
+**Painel**
+
+[NOVO MARCOPOLO G8 PARADISO 1800 DD- CABINE DO MOTORISTA - SCANIA BUS](https://www.youtube.com/watch?v=zRz50ejjmvo) <br>
+
 **Testes**
 
 [Dicas para teste ônibus rodoviário | Parte 1](https://www.youtube.com/watch?v=BmrEd_HEuD4) <br>
