@@ -10,6 +10,7 @@
 **Painel**
 
 [NOVO MARCOPOLO G8 PARADISO 1800 DD- CABINE DO MOTORISTA - SCANIA BUS](https://www.youtube.com/watch?v=zRz50ejjmvo) <br>
+[Painel Marcopolo DD 1800 G8](https://www.youtube.com/watch?v=re5bNrhOeKY) <br>
 
 **Testes**
 
