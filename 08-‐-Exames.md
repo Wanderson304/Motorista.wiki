@@ -5,6 +5,11 @@
 ???? <br>
 ????
 
+**Médico**
+
+???? <br>
+????
+
 **Psicotécnico**
 
 [Exame psicotécnico detran 2026 - Psicotécnico detran 2026 - Teste psicotécnico detran 2026](https://www.youtube.com/watch?v=7hBOJuJim6Y&list=PL5jp_ynutHcaYyh6IoQFlgJUPF_BKNlu-) - OK <br>
