@@ -17,3 +17,5 @@
 [PSICOTECNICO do DETRAN 2026. AVALIAÇÃO PSICOLÓGICA DETRAN 2026. Teste de atenção. Exame psicológico](https://www.youtube.com/watch?v=i-zbND0H4t8) <br>
 [PSICOTÉCNICO DETRAN 2026](https://www.youtube.com/watch?v=9N8WgwCR7yw&list=PL5jp_ynutHcYigCxbmJ86sA_FeGqpWfxX) <br>
 [Série Exame Psicotécnico Detran 2026](https://www.youtube.com/playlist?list=PLe8yNCAQGI12xxQlDfz72aZZ-YgPWfG8N) <br>
+
+Após as aulas faça o simulado on-line.
