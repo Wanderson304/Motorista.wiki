@@ -35,7 +35,7 @@ Status: ❌ ⏳ ✔️
 
 [[OBS. Até aqui já pode procurar vagas manobrista de ônibus ou motorista]] ❌ <br>
 
-04 - Especialização Prática em Transporte de Passageiros <br> 
+04 - Especialização Prática em Transporte de Passageiros e Segurança <br> 
 
 - Etapa 1 - [Especialização Prática em Transporte de Passageiros](https://autoescolatecnica.com.br/cursos-profissionais) <br>
 **Obs.** É o curso de Especializados de Atuação com (16H)
