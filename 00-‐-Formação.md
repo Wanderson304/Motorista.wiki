@@ -11,8 +11,8 @@ Status: ❌ ⏳ ✔️
 [DOCUMENTAÇÃO DAS ETAPAS](https://www.poupatempo.sp.gov.br/carta/5DA3D5FE-A46E-4757-83CD-3482614564D6) <br>
 
 - Etapa 1 - Faça o exame toxicológico - ✔️ <br>
-- Etapa 2 - Faça o exame médico ⏳ <br>
-- Etapa 2 - Faça o exame psicotécnico ⏳ <br>
+- Etapa 2 - Faça o exame médico - ⏳ <br>
+- Etapa 2 - Faça o exame psicotécnico - ⏳ <br>
 - Etapa 2 - Solicite a mudança de categoria ❌ <br>
 - Etapa 4 - Curso Prático ❌ <br>
 - Etapa 5 - Agende e realize a prova prática ❌ <br>
