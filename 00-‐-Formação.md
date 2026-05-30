@@ -31,8 +31,7 @@ Status: ❌ ⏳ ✔️
 [DOCUMENTAÇÃO DAS ETAPAS](https://www.poupatempo.sp.gov.br/carta/75647A0E-23ED-4F04-B1EA-E7DBD4B669E9) <br>
 
 - Etapa 1 - [Curso de Transporte Coletivo](https://github.com/Wanderson304/Motorista/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-Transporte-coletivo) ❌ <br>
-- Etapa 2 - Prova teórica Transporte Coletivo ❌ <br>
-- Etapa 3 - [Direção Defensiva: Transporte de Pessoas](https://www.institutotreni.com.br/cursos/curso-direcao-defensiva:-transporte-de-pessoas) ❌ <br>
+- Etapa 2 - [Direção Defensiva: Transporte de Pessoas](https://www.institutotreni.com.br/cursos/curso-direcao-defensiva:-transporte-de-pessoas) ❌ <br>
 
 [[OBS. Até aqui já pode procurar vagas manobrista de ônibus ou motorista]] ❌ <br>
 
