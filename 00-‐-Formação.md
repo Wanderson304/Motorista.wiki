@@ -38,6 +38,8 @@ Etapa 2 - Prova teórica Transporte Coletivo ❌ <br>
 Etapa 1 - [Especialização Prática em Transporte de Passageiros](https://autoescolatecnica.com.br/cursos-profissionais) <br>
 **Obs.** É o curso de Especializados de Atuação com (16H)
 
+Etapa 2 - [Direção Defensiva: Transporte de Pessoas](https://www.institutotreni.com.br/cursos/curso-direcao-defensiva:-transporte-de-pessoas) <br>
+
 05 - Atuação Motorista manobrista <br> 
 
 Etapa 1 - Atuação por 6 meses <br> 
