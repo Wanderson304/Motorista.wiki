@@ -25,6 +25,7 @@ Etapa 6 - Acompanhe a emissão da sua CNH ❌ <br>
 Etapa 1 - Clique no botão "Iniciar serviço" e realize o login ❌ <br>
 Etapa 2 - Avaliação psicológica ❌ <br>
 Etapa 3 - Acompanhe a emissão da sua CNH ❌ <br>
+Etapa 4 - [[Procurar vagas manobrista de ônibus]] ❌ <br>
 
 03 - Especialização em Transporte Coletivo <br> 
 
