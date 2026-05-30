@@ -32,6 +32,7 @@ Status: ❌ ⏳ ✔️
 
 - Etapa 1 - [Curso de Transporte Coletivo](https://github.com/Wanderson304/Motorista/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-Transporte-coletivo) ❌ <br>
 - Etapa 2 - Prova teórica Transporte Coletivo ❌ <br>
+- Etapa 3 - [Direção Defensiva: Transporte de Pessoas](https://www.institutotreni.com.br/cursos/curso-direcao-defensiva:-transporte-de-pessoas) ❌ <br>
 
 [[OBS. Até aqui já pode procurar vagas manobrista de ônibus ou motorista]] ❌ <br>
 
@@ -41,7 +42,6 @@ Status: ❌ ⏳ ✔️
 **Obs.** É o curso de Especializados de Atuação com (16H)
 
 - Etapa 2 - [Curso Noções de direção segura para motoristas de ônibus](https://digital.sestsenat.org.br/cursos/nocoes-de-direcao-segura-para-motoristas-de-onibus) <br>
-- Etapa 2 - [Direção Defensiva: Transporte de Pessoas](https://www.institutotreni.com.br/cursos/curso-direcao-defensiva:-transporte-de-pessoas) <br>
 
 05 - Atuação Motorista manobrista <br> 
 
