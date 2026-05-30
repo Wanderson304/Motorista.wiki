@@ -37,10 +37,10 @@ Etapa 2 - Prova teórica Transporte Coletivo ❌ <br>
 
 Etapa 1 - [Especialização Prática em Transporte de Passageiros](https://autoescolatecnica.com.br/cursos-profissionais) <br>
 
-05 - Atuação Motorista de Onibus Urbano <br> 
+05 - Atuação Motorista manobrista <br> 
 
 Etapa 1 - Atuação por 6 meses <br> 
-Etapa 2 - Procurar vagas e motorista de ônibus no Maranhão<br> 
+Etapa 2 - Tentar vagas de motorista de ônibus <br> 
 
 
 **Outros**
