@@ -36,6 +36,7 @@ Etapa 2 - Prova teórica Transporte Coletivo ❌ <br>
 04 - Especialização Prática em Transporte de Passageiros <br> 
 
 Etapa 1 - [Especialização Prática em Transporte de Passageiros](https://autoescolatecnica.com.br/cursos-profissionais) <br>
+**Obs.** É o curso de Especializados de Atuação com (16H)
 
 05 - Atuação Motorista manobrista <br> 
 
