@@ -9,3 +9,4 @@
 [TESTE PRÁTICO DE MOTORISTA PART TEORICA](https://www.youtube.com/watch?v=ap6MahcZzN4) <br>
 [DICAS DE COMO FAZER UM BOM TESTE DE DIREÇÃO EM ÔNIBUS](https://www.youtube.com/watch?v=kT4GfDcm2O8) <br>
 [Treinamento na garagem - Manobra entre os cones - Marcopolo G8 e G7](https://www.youtube.com/watch?v=pa3xRpBKDOo) <br>
+[DICAS DE COMO FAZER UM TESTE PRÁTICO DE DIREÇÃO EM ÔNIBUS URBANO](https://www.youtube.com/watch?v=-KXDn5RijNA) <br>
