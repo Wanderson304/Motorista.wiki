@@ -5,3 +5,4 @@
 [CFC Unidos](https://cfcunidos.com.br/maua/) - Vários cursos complementares <br>
 [Manual do transito](https://manualdotransito.com.br/) - Vários cursos complementares <br>
 [Auto Escola em Minutos](https://www.youtube.com/@AutoEscolaemMinutos) - Simulados e Cursos <br>
+[Plantão do busão](https://www.youtube.com/@plantaodobusao) - Dicas do dia a dia - [[BASE]] <br>
