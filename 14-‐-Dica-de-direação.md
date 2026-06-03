@@ -29,4 +29,4 @@
 [Como fazer baliza - 3 Pontos](https://www.youtube.com/shorts/cQw63B5osMM) - Carro grande <br>
 [Dica para estacionar - 1](https://www.youtube.com/shorts/ibyKf8O8AbA) <br>
 [Série Baliza](https://www.youtube.com/watch?v=OgAuhTIPBSs&list=PLYnBiXValv29skeETvc7BGNscbwGOikKS) <br>
-[Sair da baliza em descida](https://www.youtube.com/watch?v=aZOobDolufA) <br>
+[Sair da baliza em descida](https://www.youtube.com/watch?v=aZOobDolufA) - [[BASE]] <br>
