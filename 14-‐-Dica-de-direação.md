@@ -1,8 +1,10 @@
 **Dica de direção**
 
+[Desafio SP: Como Dirigir em São Paulo sem se Perder!](https://www.youtube.com/watch?v=1bncw-S7nhI) - [[BASE]] <br>
 [DIRIGINDO NO TRÂNSITO NOS MÍNIMOS DETALHES! DICAS PARA RECEM HABILITADOS!](https://www.youtube.com/watch?v=0oWQTSn-L8Q) - [[BASE]] <br>
 [COMO DIRIGIR EM GRANDES AVENIDAS](https://www.youtube.com/watch?v=NxaXf5ax4SY) <br>
 [Como dirigir no trânsito em avenidas movimentadas](https://www.youtube.com/watch?v=eGp2ayELirg) <br>
+[APRENDA A DIRIGIR NO TRÂNSITO PESADO!](https://www.youtube.com/watch?v=x-NgeeRyTmM) <br>
 
 **Baliza**
 
