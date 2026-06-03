@@ -4,7 +4,9 @@
 
 **Geral**
 
+[Desafio SP: Como Dirigir em São Paulo sem se Perder!](https://www.youtube.com/watch?v=1bncw-S7nhI) - [[BASE]] <br>
 [DIRIGINDO NO TRÂNSITO NOS MÍNIMOS DETALHES! DICAS PARA RECEM HABILITADOS!](https://www.youtube.com/watch?v=0oWQTSn-L8Q) - [[BASE]] <br>
+
 [15 dicas para dirigir em São Paulo e o trânsito de sexta-feira!](https://www.youtube.com/watch?v=DemD-nIn6D4) <br>
 [Dirigir em São Paulo: cuidados básicos e mais mudança de faixa](https://www.youtube.com/watch?v=L2DCoANjsm8) <br>
 [Como Dirigir e observar as sinalizações de trânsito ao mesmo tempo](https://www.youtube.com/watch?v=jbqfXnoN-r4) <br>
