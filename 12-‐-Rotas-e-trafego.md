@@ -36,4 +36,5 @@
 [Dirigindo no Sumaré, um bairro da Zona Oeste de São Paulo, distrito de Perdizes (com narração)](https://www.youtube.com/watch?v=zO9o8Pqm8DE) <br>
 [4K São Paulo Zona Oeste, Brasil [RECUT] | Driving Around](https://www.youtube.com/watch?v=RDPzgv20U9U) <br>
 [Dirigindo pelo tranquilo bairro Alto da Lapa (com narração)](https://www.youtube.com/watch?v=WP2QQw9pliY&list=PLUakAhKs-gjJhycC1xiPt5w-2FMZY6eqv) <br>
+[Dirigindo da Pompéia até a Lapa na Zona Oeste de São Paulo 4K](https://www.youtube.com/watch?v=UxviJMumAlk) <br>
 
