@@ -8,7 +8,7 @@
 
 [AUTOESCOLA - O QU É FREIO MOTOR? QUANDO DEVO UTILIZAR?](https://www.youtube.com/watch?v=VG3rxSkzbkw) - Freio motor - [[BASE]] <br>
 [Descer Serra Sem Medo: Dicas de Freio Motor e Segurança](https://www.youtube.com/watch?v=EOg9O1Q1vgQ) - Freio motor - [[BASE]] <br>
-[SUBIR E DESCER UMA SERRA DIRIGINDO DICAS IMPORTANTES - AUTO ESCOLA ONLINE DOUTOR VOLANTE](https://www.youtube.com/watch?v=qXYJOO-2HRE) - Freio motor - [[BASE]] <br>
+[SUBIR E DESCER UMA SERRA DIRIGINDO DICAS IMPORTANTES](https://www.youtube.com/watch?v=qXYJOO-2HRE) - Freio motor - [[BASE]] <br>
 
 **Baliza**
 
