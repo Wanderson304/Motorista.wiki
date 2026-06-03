@@ -1,0 +1,23 @@
+**Dica de direção**
+
+[DIRIGINDO NO TRÂNSITO NOS MÍNIMOS DETALHES! DICAS PARA RECEM HABILITADOS!](https://www.youtube.com/watch?v=0oWQTSn-L8Q) - [[BASE]] <br>
+[COMO DIRIGIR EM GRANDES AVENIDAS](https://www.youtube.com/watch?v=NxaXf5ax4SY) <br>
+[Como dirigir no trânsito em avenidas movimentadas](https://www.youtube.com/watch?v=eGp2ayELirg) <br>
+
+**Baliza**
+
+[Como estacionar carro grande ](https://www.youtube.com/shorts/fMym5kSKRbc) - [[BASE]] <br>
+[APRENDA A FAZER BALIZA PERFEITA EM APENAS 3 MINUTOS! PASSO A PASSO!](https://www.youtube.com/watch?v=e5GklE4hJx8) <br>
+[APRENDA A FAZER BALIZA PERFEITA PASSO A PASSO!](https://www.youtube.com/watch?v=21dT9GqVS6g) <br>
+[APRENDA A ESTACIONAR DE RÉ EM SHOPPING E SUPERMERCADOS!](https://www.youtube.com/watch?v=DXG9oyoQbtU) <br>
+[Como estacionar carro grande - Parte 1](https://www.youtube.com/shorts/2iUBQ95t8jE) <br>
+[Como estacionar carro grande - Parte 2](https://www.youtube.com/shorts/fMym5kSKRbc) <br>
+[Como estacionar de ré sem erros](https://www.youtube.com/shorts/P41wxBcbqX4) <br>
+[Aprenda o jeito mais fácil e seguro de estacionar em vagas de supermercado!](https://www.youtube.com/watch?v=sj-bpA8SXqY) <br>
+
+[BALIZA. Hacth X Sedã 1°parte](https://www.youtube.com/watch?v=DJWPYC7b9l8) <br>
+[BALIZA. Hacth X Sedã 2°parte](https://www.youtube.com/watch?v=ND3PVrixp-g) <br>
+
+[Como fazer baliza - 3 Pontos](https://www.youtube.com/shorts/cQw63B5osMM) - Carro grande <br>
+[Dica para estacionar - 1](https://www.youtube.com/shorts/ibyKf8O8AbA) <br>
+[Série Baliza](https://www.youtube.com/watch?v=OgAuhTIPBSs&list=PLYnBiXValv29skeETvc7BGNscbwGOikKS) <br>
