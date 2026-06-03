@@ -6,8 +6,8 @@
 
 **Baliza**
 
-[Como estacionar carro grande - 1](https://www.youtube.com/shorts/fMym5kSKRbc) - [[BASE]] <br>
-[Como estacionar carro grande - 2](https://www.youtube.com/watch?v=MwG1Yk2t_J4) - [[BASE]] <br>
+[Como estacionar carro grande - 1](https://www.youtube.com/shorts/fMym5kSKRbc) - [[BASE]] - Não usar acelerador <br>
+[Como estacionar carro grande - 2](https://www.youtube.com/watch?v=MwG1Yk2t_J4) - [[BASE]] -  Não usar acelerador <br>
 
 [APRENDA A FAZER BALIZA PERFEITA EM APENAS 3 MINUTOS! PASSO A PASSO!](https://www.youtube.com/watch?v=e5GklE4hJx8) <br>
 [APRENDA A FAZER BALIZA PERFEITA PASSO A PASSO!](https://www.youtube.com/watch?v=21dT9GqVS6g) <br>
