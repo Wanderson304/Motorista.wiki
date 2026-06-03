@@ -12,3 +12,4 @@
 
 [Como CONFIGURAR o GPS do WAZE da MANEIRA CERTA](https://www.youtube.com/watch?v=zjqYD5M-xHg) <br>
 [O Ajuste Oculto no Waze que Todo Motorista Precisa Ativar!](https://www.youtube.com/watch?v=1es1hVk-lNc) <br>
+[Como NÃO se perder na Marginal Pinheiros usando o GPS](https://www.youtube.com/watch?v=Mo8ubP7CaJU) <br>
