@@ -30,3 +30,11 @@
 [Dica para estacionar - 1](https://www.youtube.com/shorts/ibyKf8O8AbA) <br>
 [Série Baliza](https://www.youtube.com/watch?v=OgAuhTIPBSs&list=PLYnBiXValv29skeETvc7BGNscbwGOikKS) <br>
 [Sair da baliza em descida](https://www.youtube.com/watch?v=aZOobDolufA) - [[BASE]] <br>
+
+**Regras de estacionamento**
+
+[Placas de estacionamento](https://www.youtube.com/shorts/8QYgBGXlLmM) - [[BASE]] <br>
+[CUIDADO: NEM SEMPRE PODE ESTACIONAR NO RECUO](https://www.youtube.com/watch?v=Sr4Gj9R7xEM) <br>
+[Como estacionar em vagas em frente de estabelecimento comercial](https://www.youtube.com/watch?v=yoBTBVLmRKw) <br>
+
+
