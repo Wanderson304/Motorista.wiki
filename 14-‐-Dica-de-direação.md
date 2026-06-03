@@ -6,7 +6,9 @@
 
 **Baliza**
 
-[Como estacionar carro grande ](https://www.youtube.com/shorts/fMym5kSKRbc) - [[BASE]] <br>
+[Como estacionar carro grande - 1](https://www.youtube.com/shorts/fMym5kSKRbc) - [[BASE]] <br>
+[Como estacionar carro grande - 2](https://www.youtube.com/watch?v=MwG1Yk2t_J4) - [[BASE]] <br>
+
 [APRENDA A FAZER BALIZA PERFEITA EM APENAS 3 MINUTOS! PASSO A PASSO!](https://www.youtube.com/watch?v=e5GklE4hJx8) <br>
 [APRENDA A FAZER BALIZA PERFEITA PASSO A PASSO!](https://www.youtube.com/watch?v=21dT9GqVS6g) <br>
 [APRENDA A ESTACIONAR DE RÉ EM SHOPPING E SUPERMERCADOS!](https://www.youtube.com/watch?v=DXG9oyoQbtU) <br>
