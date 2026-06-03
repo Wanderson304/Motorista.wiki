@@ -32,7 +32,7 @@
 [Série Baliza](https://www.youtube.com/watch?v=OgAuhTIPBSs&list=PLYnBiXValv29skeETvc7BGNscbwGOikKS) <br>
 [Sair da baliza em descida](https://www.youtube.com/watch?v=aZOobDolufA) - [[BASE]] <br>
 
-**Regras de estacionamento**
+**Regras de estacionamento/estacionamento**
 
 [SAIR DA LADEIRA USANDO O FREIO DE MÃO](https://www.youtube.com/shorts/fgm1T0VDmNQ) - [[BASE]] <br>
 [Placas de estacionamento](https://www.youtube.com/shorts/8QYgBGXlLmM) - [[BASE]] <br>
