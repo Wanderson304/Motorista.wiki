@@ -35,7 +35,8 @@
 **Regras de estacionamento/estacionamento**
 
 [SAIR DA LADEIRA USANDO O FREIO DE MÃO](https://www.youtube.com/shorts/fgm1T0VDmNQ) - [[BASE]] <br>
-[Placas de estacionamento](https://www.youtube.com/shorts/8QYgBGXlLmM) - [[BASE]] <br>
+[Placas de estacionamento - 1 ](https://www.youtube.com/shorts/8QYgBGXlLmM) - [[BASE]] <br>
+[Placas de estacionamento - 2](https://www.youtube.com/shorts/Mte9Zx2MGbY) - [[BASE]] <br>
 [CUIDADO: NEM SEMPRE PODE ESTACIONAR NO RECUO](https://www.youtube.com/watch?v=Sr4Gj9R7xEM) <br>
 [Como estacionar em vagas em frente de estabelecimento comercial](https://www.youtube.com/watch?v=yoBTBVLmRKw) <br>
 
