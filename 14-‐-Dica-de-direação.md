@@ -5,6 +5,7 @@
 [COMO DIRIGIR EM GRANDES AVENIDAS](https://www.youtube.com/watch?v=NxaXf5ax4SY) <br>
 [Como dirigir no trânsito em avenidas movimentadas](https://www.youtube.com/watch?v=eGp2ayELirg) <br>
 [APRENDA A DIRIGIR NO TRÂNSITO PESADO!](https://www.youtube.com/watch?v=x-NgeeRyTmM) <br>
+[SAIR DA LADEIRA USANDO O FREIO DE MÃO](https://www.youtube.com/shorts/fgm1T0VDmNQ) - [[BASE]] <br>
 
 [AUTOESCOLA - O QU É FREIO MOTOR? QUANDO DEVO UTILIZAR?](https://www.youtube.com/watch?v=VG3rxSkzbkw) - Freio motor - [[BASE]] <br>
 [Descer Serra Sem Medo: Dicas de Freio Motor e Segurança](https://www.youtube.com/watch?v=EOg9O1Q1vgQ) - Freio motor - [[BASE]] <br>
@@ -33,6 +34,7 @@
 
 **Regras de estacionamento**
 
+[SAIR DA LADEIRA USANDO O FREIO DE MÃO](https://www.youtube.com/shorts/fgm1T0VDmNQ) - [[BASE]] <br>
 [Placas de estacionamento](https://www.youtube.com/shorts/8QYgBGXlLmM) - [[BASE]] <br>
 [CUIDADO: NEM SEMPRE PODE ESTACIONAR NO RECUO](https://www.youtube.com/watch?v=Sr4Gj9R7xEM) <br>
 [Como estacionar em vagas em frente de estabelecimento comercial](https://www.youtube.com/watch?v=yoBTBVLmRKw) <br>
