@@ -44,3 +44,16 @@
 
 [Sair de uma ladeira usando freio de mão](https://www.youtube.com/shorts/y2phaSoGZf4) <br>
 [Sair da baliza em descida usando freio de mão](https://www.youtube.com/watch?v=aZOobDolufA) - [[BASE]] <br>
+
+**Rodovia**
+
+[Como entrar na rodovia](https://www.youtube.com/shorts/KLyTrNbvJ_U) <br>
+[Como sair da rodovia com segurança](https://www.youtube.com/shorts/i97nxESCkZQ) <br>
+[Como dirigir sozinha na estrada | Perca o medo de rodovia](https://www.youtube.com/watch?v=KFPzzhih3eg) <br>
+[COMO DIRIGIR NA RODOVIA PELA PRIMEIRA VEZ (DICAS)](https://www.youtube.com/watch?v=BE_7Qyq4rGk) <br>
+[]() <br>
+[]() <br>
+
+
+
+
