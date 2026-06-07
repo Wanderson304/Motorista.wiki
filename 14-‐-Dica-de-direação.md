@@ -47,12 +47,16 @@
 
 **Rodovia**
 
+[AULA DE COMO DIRIGIR NA RODOVIA MUITAS DICAS E APRENDIZAGEM](https://www.youtube.com/watch?v=_RdHy2Dy6zc) <br>
+[APRENDA A DIRIGIR NA ESTRADA COM ESSAS DICAS!](https://www.youtube.com/watch?v=P_8wGlne95s) <br>
+[Como funciona a sinalização das rodovias](https://www.youtube.com/watch?v=TUBH2JDT-rI) <br>
 [Como entrar na rodovia](https://www.youtube.com/shorts/KLyTrNbvJ_U) <br>
 [Como sair da rodovia com segurança](https://www.youtube.com/shorts/i97nxESCkZQ) <br>
 [Como dirigir sozinha na estrada | Perca o medo de rodovia](https://www.youtube.com/watch?v=KFPzzhih3eg) <br>
 [COMO DIRIGIR NA RODOVIA PELA PRIMEIRA VEZ (DICAS)](https://www.youtube.com/watch?v=BE_7Qyq4rGk) <br>
-[]() <br>
-[]() <br>
+[5 DICAS IMPORTANTES QUE APRENDI DIRIGINDO NA ESTRADA!](https://www.youtube.com/watch?v=99eymsAYUq8) <br>
+[DICAS TÉCNICAS PARA DIRIGIR NA RODOVIA NA VISÃO DO MOTORISTA](https://www.youtube.com/watch?v=iD3vqi1iB1o) <br>
+
 
 
 
