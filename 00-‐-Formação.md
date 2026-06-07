@@ -41,9 +41,9 @@ Status: ❌ ⏳ ✔️
 
 - Etapa 2 - [Curso Noções de direção segura para motoristas de ônibus](https://digital.sestsenat.org.br/cursos/nocoes-de-direcao-segura-para-motoristas-de-onibus) <br>
 
-05 - Atuação Motorista manobrista <br> 
+05 - Buscar vagas de emprego <br> 
 
-- Etapa 1 - Atuação por 6 meses <br> 
+- Etapa 1 - Manobrista (Valor acima de R$ 3.000,00) <br> 
 - Etapa 2 - Tentar vagas de motorista de ônibus <br> 
 
 **Outros**
