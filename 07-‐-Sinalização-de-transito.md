@@ -24,6 +24,7 @@
 [Área de conflito. O que significa está sinalização?](https://www.youtube.com/watch?v=ICtTZtwFSYw) <br>
 [Faixa de canalização](https://www.youtube.com/shorts/7r08sHDSOvk) <br>
 [ENTENDA AS LINHAS NO ASFALTO](https://www.youtube.com/watch?v=6ihl8W-E99c) <br>
+[Linhas de Ultrapassagem, Como Ultrapassar corretamente](https://www.youtube.com/watch?v=2uJsLd1IQH0) <br>
 
 **Sinalização de rodovias**
 
