@@ -1,6 +1,13 @@
 **Teste Detran**
 
 [Vídeo parte 3 - Dicas para passar no exame](https://www.youtube.com/watch?v=CmHa7QKn3k8) - [[BASE]] - Checklist <br>
+[O QUE MAIS REPROVA NO EXAME DE DIREÇÃO CATEGORIA D! O QUE É MAIS COBRADO NO EXAME?](https://www.youtube.com/watch?v=Y4-veCkWXlE) <br>
 [PRE EXAME DE ÔNIBUS TREINAMENTO AUTOESCOLA](https://www.youtube.com/watch?v=rykYVVlAaNc) <br>
 [DICAS SOBRE COMO FAZER UM TESTE DE DIREÇÃO EM ÔNIBUS](https://www.youtube.com/watch?v=r7wEmO16_wM) <br>
 [O que mais reprova nos exames de direção categoria D](https://www.youtube.com/watch?v=IQO4MzLzjHs) <br>
+
+
+**Dicas de pilotagem - Aulas***
+
+[Aula Prática de Ônibus nas Ruas e Rodovias](https://www.youtube.com/watch?v=5CF9KO-y6m8) <br>
+[Como fazer a baliza no ônibus. Aprenda o passo a passo em detalhes.](https://www.youtube.com/watch?v=B61oWIvgyrs) <br>
