@@ -4,6 +4,11 @@
 [TODAS as PLACAS de REGULAMENTAÇÃO de TRÂNSITO EXPLICADAS!](https://www.youtube.com/watch?v=F1TQszrkuV8) <br>
 [TODAS as PLACAS de ADVERTÊNCIA de TRÂNSITO EXPLICADAS!](https://www.youtube.com/watch?v=cPqramkhrE8) <br>
 [Como DECORAR as PLACAS DE TRÂNSITO - ADVERTÊNCIA](https://www.youtube.com/watch?v=LwSoDvL62YI) <br>
+[Conhecendo placas de trânsitos e vias!](https://www.youtube.com/watch?v=hKckRwGVVYk) <br>
+
+[Aprenda Placas de Regulamentação e seus significados](https://www.youtube.com/watch?v=PeD8RGYmedg) <br>
+[Aprenda Placas de Advertência e seus significados](https://www.youtube.com/watch?v=fG9LF6gIweU) <br>
+[Aprenda Placas de Indicação, Identificação e Atrativos Turísticos](https://www.youtube.com/watch?v=GIX1Bj0VjtI) <br>
 
 **Testes**
 
@@ -20,4 +25,11 @@
 [Faixa de canalização](https://www.youtube.com/shorts/7r08sHDSOvk) <br>
 [ENTENDA AS LINHAS NO ASFALTO](https://www.youtube.com/watch?v=6ihl8W-E99c) <br>
 
+**Sinalização de rodovias**
+
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
 
