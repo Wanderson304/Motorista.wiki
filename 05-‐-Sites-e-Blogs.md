@@ -11,4 +11,4 @@
 
 **Carros Pequenos**
 
-[Adno Santos Instrutor de Trânsito](https://www.youtube.com/@adnosantos/shorts) - Dicas e direção - [[BASE]] <br>
+[Adno Santos Instrutor de Trânsito](https://www.youtube.com/@adnosantos/shorts) - Dicas, e aulas de direção - [[BASE]] <br>
