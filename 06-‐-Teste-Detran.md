@@ -12,3 +12,4 @@
 [Aula Prática de Ônibus nas Ruas e Rodovias](https://www.youtube.com/watch?v=5CF9KO-y6m8) <br>
 [Como fazer a baliza no ônibus. Aprenda o passo a passo em detalhes.](https://www.youtube.com/watch?v=B61oWIvgyrs) <br>
 [BALIZA MICRO-ÔNIBUS | MACETES DA PROVA | MUITO FÁCIL!](https://www.youtube.com/watch?v=IN7i-ccgNPI) <br>
+[Como fazer a balizza em Onibu](https://www.youtube.com/shorts/8eReXYpxYYU) - [[BASE]] <br>
