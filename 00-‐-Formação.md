@@ -22,9 +22,8 @@ Status: ❌ ⏳ ✔️
 
 [DOCUMENTAÇÃO DAS ETAPAS](https://www.poupatempo.sp.gov.br/carta/8F78A714-834C-4B4F-971F-98BE9AB0A084) <br>
 
-- Etapa 1 - Clique no botão "Iniciar serviço" e realize o login ❌ <br>
-- Etapa 2 - Avaliação psicológica ❌ <br>
-- Etapa 3 - Acompanhe a emissão da sua CNH ❌ <br>
+- Etapa 1 - Avaliação psicológica ✔️ <br>
+- Etapa 2 - Acompanhe a emissão da sua CNH ✔️ <br>
 
 03 - Especialização em Transporte Coletivo <br> 
 
