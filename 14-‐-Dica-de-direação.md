@@ -40,4 +40,7 @@
 [CUIDADO: NEM SEMPRE PODE ESTACIONAR NO RECUO](https://www.youtube.com/watch?v=Sr4Gj9R7xEM) <br>
 [Como estacionar em vagas em frente de estabelecimento comercial](https://www.youtube.com/watch?v=yoBTBVLmRKw) <br>
 
+**Freio de mão**
 
+[Sair de uma ladeira usando freio de mão](https://www.youtube.com/shorts/y2phaSoGZf4) <br>
+[Sair da baliza em descida usando freio de mão](https://www.youtube.com/watch?v=aZOobDolufA) - [[BASE]] <br>
