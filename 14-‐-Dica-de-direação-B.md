@@ -43,6 +43,7 @@
 [Como estacionar de RÉ - Técnica 1](https://www.youtube.com/shorts/FAxmIfzrL74) <br>
 [Como estacionar de RÉ - Técnica 2](https://www.youtube.com/shorts/yp36maM1SiE) <br>
 [APRENDA A ESTACIONAR DE RÉ](https://www.youtube.com/shorts/bqHXGQv83So) <br>
+[APRENDA A ESTACIONAR DE RÉ EM SHOPPING E SUPERMERCADOS!](https://www.youtube.com/watch?v=DXG9oyoQbtU&t=34s) - [[BASE]] <br>
 
 **Freio de mão**
 
