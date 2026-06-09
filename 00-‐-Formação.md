@@ -13,7 +13,7 @@ Status: ❌ ⏳ ✔️
 - Etapa 1 - Faça o exame toxicológico - ✔️ <br>
 - Etapa 2 - Faça o exame médico - ⏳ <br>
 - Etapa 2 - Faça o exame psicotécnico - ✔️ <br>
-- Etapa 2 - Solicite a mudança de categoria ✔️ <br>
+- Etapa 2 - Solicite a mudança de categoria - ✔️ <br>
 - Etapa 4 - Curso Prático ❌ <br>
 - Etapa 5 - Agende e realize a prova prática ❌ <br>
 - Etapa 6 - Acompanhe a emissão da sua CNH ❌ <br>
