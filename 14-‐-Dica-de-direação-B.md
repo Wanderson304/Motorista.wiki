@@ -40,6 +40,10 @@
 [CUIDADO: NEM SEMPRE PODE ESTACIONAR NO RECUO](https://www.youtube.com/watch?v=Sr4Gj9R7xEM) <br>
 [Como estacionar em vagas em frente de estabelecimento comercial](https://www.youtube.com/watch?v=yoBTBVLmRKw) <br>
 
+[Como estacionar de RÉ - Técnica 1](https://www.youtube.com/shorts/FAxmIfzrL74) <br>
+[Como estacionar de RÉ - Técnica 2](https://www.youtube.com/shorts/yp36maM1SiE) <br>
+[APRENDA A ESTACIONAR DE RÉ](https://www.youtube.com/shorts/bqHXGQv83So) <br>
+
 **Freio de mão**
 
 [Sair de uma ladeira usando freio de mão](https://www.youtube.com/shorts/y2phaSoGZf4) <br>
