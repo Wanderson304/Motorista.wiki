@@ -31,16 +31,15 @@ Status: ❌ ⏳ ✔️
 
 - Etapa 1 - [Curso de Transporte Coletivo](https://github.com/Wanderson304/Motorista/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-Transporte-coletivo) ❌ <br>
 - Etapa 2 - [Direção Defensiva: Transporte de Pessoas](https://www.institutotreni.com.br/cursos/curso-direcao-defensiva:-transporte-de-pessoas) ❌ <br>
-- Etapa 3 - [Curso de Mecânica Básica de veículos pesados](https://github.com/Wanderson304/Motorista/wiki/10-%E2%80%90-Mecanica) <br> 
+- Etapa 3 - [Curso Noções de direção segura para motoristas de ônibus](https://digital.sestsenat.org.br/cursos/nocoes-de-direcao-segura-para-motoristas-de-onibus) <br>
 
 [[OBS. Até aqui já pode procurar vagas manobrista de ônibus ou motorista]] ❌ <br>
 
-04 - Especialização Prática em Transporte de Passageiros e Segurança <br> 
+04 - Especialização Prática em Transporte de Passageiros, Segurança e Mecânica<br> 
 
-- Etapa 1 - [Especialização Prática em Transporte de Passageiros](https://autoescolatecnica.com.br/cursos-profissionais) <br>
-**Obs.** É o curso de Especializados de Atuação com (16H)
-
-- Etapa 2 - [Curso Noções de direção segura para motoristas de ônibus](https://digital.sestsenat.org.br/cursos/nocoes-de-direcao-segura-para-motoristas-de-onibus) <br>
+- Etapa 1 - [Curso de Mecânica Básica de veículos pesados](https://github.com/Wanderson304/Motorista/wiki/10-%E2%80%90-Mecanica) <br>
+- Etapa 2 - [Especialização Prática em Transporte de Passageiros]() <br>
+**Obs.** procure uma escola que ofereça curso de aperfeiçoamento.
 
 05 - Buscar vagas de emprego <br> 
 
