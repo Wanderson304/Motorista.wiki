@@ -38,8 +38,8 @@ Status: ❌ ⏳ ✔️
 04 - Especialização Prática em Transporte de Passageiros, Segurança e Mecânica<br> 
 
 - Etapa 1 - [Curso de Mecânica Básica de veículos pesados](https://github.com/Wanderson304/Motorista/wiki/10-%E2%80%90-Mecanica) <br>
-- Etapa 2 - [Especialização Prática em Transporte de Passageiros]() <br>
-**Obs.** procure uma escola que ofereça curso de aperfeiçoamento.
+- Etapa 2 - [Especialização Prática em Transporte de Passageiros](https://autoescolatecnica.com.br/cursos-servicos/aulas-de-aperfeicoamento) <br>
+**Obs.** procure uma escola que ofereça curso de aperfeiçoamento próximo de você.
 
 05 - Buscar vagas de emprego <br> 
 
