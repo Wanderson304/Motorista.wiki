@@ -3,3 +3,12 @@
 [Como dirigir ônibus, vídeo simplificando tudo - Marcopolo Andare Class](https://www.youtube.com/watch?v=edPAFtFyhy8) - [[BASE]] <br>
 [Saindo de Criuva ate a Villa Dei Troni](https://www.youtube.com/watch?v=s8Y5QK8On7o) <br>
 [Marcopolo G7 IVECO](https://www.youtube.com/watch?v=P6k6Ik3ccmo) <br>
+[Treinamento em curvas, valetas e ruas estreitas](https://www.youtube.com/watch?v=Autvs3T4uAo) <br>
+
+**Baliza**
+
+[Como fazer baliza em ônibus grande](https://www.youtube.com/watch?v=_N1or51N1zs) <br>
+[Como fazer baliza com ônibus convencional 2](https://www.youtube.com/watch?v=pNf0WYLpd9o) <br>
+[Dicas de baliza com ônibus](https://www.youtube.com/watch?v=NIhOCFicC1E) <br>
+[Dicas de como encostar o veículo de frente ao meio fio](https://www.youtube.com/watch?v=FLU0DhCE_HU) <br>
+[Como estacionar o articulado no ponto de parada ( de ônibus)](https://www.youtube.com/watch?v=exILDugYJYw) <br>
