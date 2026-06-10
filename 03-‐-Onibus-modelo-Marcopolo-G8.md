@@ -1,4 +1,4 @@
-**Onibus moelo Marcopolo G8**
+**Onibus modelo Marcopolo G8**
 
 [Manuais](https://onibus.marcopolo.com.br/central-de-downloads?name=&product=any&type=manuais) <br>
 
