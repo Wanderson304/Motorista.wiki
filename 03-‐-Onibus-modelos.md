@@ -1,3 +1,5 @@
+*8Geral**
+
 **Onibus modelo Marcopolo G8**
 
 [Manuais](https://onibus.marcopolo.com.br/central-de-downloads?name=&product=any&type=manuais) <br>
@@ -24,4 +26,33 @@
 [DICAS DE COMO FAZER UM BOM TESTE DE DIREÇÃO EM ÔNIBUS](https://www.youtube.com/watch?v=kT4GfDcm2O8) <br>
 [Treinamento na garagem - Manobra entre os cones - Marcopolo G8 e G7](https://www.youtube.com/watch?v=pa3xRpBKDOo) <br>
 
+============================================================================== <br>
 
+**MERCEDES BENS 1519 (Urbano)** <br>
+Tipo: Urbano
+
+[MANUAL]() <br>
+
+[????]() <br>
+
+============================================================================== <br>
+
+**Marcopolo Paradiso G8 1200 (Rodoviário)** <br>
+Tipo: Rodoviário
+
+[MANUAL]() <br>
+
+[????]() <br>
+
+============================================================================== <br>
+
+**Marcopolo Paradiso G8 1800 DD (Rodoviário)** <br>
+Tipo: Rodoviário
+
+[MANUAL]() <br>
+
+[????]() <br>
+
+============================================================================== <br>
+
+ 
