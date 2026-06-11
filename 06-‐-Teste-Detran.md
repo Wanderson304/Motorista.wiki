@@ -13,3 +13,4 @@
 [Como fazer a baliza no ônibus. Aprenda o passo a passo em detalhes.](https://www.youtube.com/watch?v=B61oWIvgyrs) <br>
 [BALIZA MICRO-ÔNIBUS | MACETES DA PROVA | MUITO FÁCIL!](https://www.youtube.com/watch?v=IN7i-ccgNPI) <br>
 [Como fazer a balizza em Onibu](https://www.youtube.com/shorts/8eReXYpxYYU) - [[BASE]] <br>
+[Treinamento na garagem - Manobra entre os cones - Marcopolo G8 e G7](https://www.youtube.com/watch?v=pa3xRpBKDOo&t=304s) <br>
