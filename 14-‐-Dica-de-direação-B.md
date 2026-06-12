@@ -13,8 +13,20 @@
 
 **Baliza**
 
+[Como estacionar carro grande](https://www.youtube.com/shorts/M4cavOe0SPA) <br>
+[Como estacionar em vagas em frente de estabelecimento comercial](https://www.youtube.com/watch?v=yoBTBVLmRKw) <br>
+
+[Como estacionar de RÉ - Técnica 1](https://www.youtube.com/shorts/FAxmIfzrL74) <br>
+[Como estacionar de RÉ - Técnica 2](https://www.youtube.com/shorts/yp36maM1SiE) <br>
+[APRENDA A ESTACIONAR DE RÉ](https://www.youtube.com/shorts/bqHXGQv83So) <br>
+[APRENDA A ESTACIONAR DE RÉ EM SHOPPING E SUPERMERCADOS! - Técnica 1](https://www.youtube.com/watch?v=DXG9oyoQbtU&t=34s) - [[BASE]] <br>
+[APRENDA A ESTACIONAR DE RÉ EM SHOPPING E SUPERMERCADOS! - Técnica 2](https://www.youtube.com/watch?v=To363v1AA2M) - [[BASE]] <br>
+
 [Como estacionar carro grande - 1](https://www.youtube.com/shorts/fMym5kSKRbc) - [[BASE]] - Não usar acelerador <br>
 [Como estacionar carro grande - 2](https://www.youtube.com/watch?v=MwG1Yk2t_J4) - [[BASE]] -  Não usar acelerador <br>
+
+[BALIZA. Hacth X Sedã 1°parte](https://www.youtube.com/watch?v=DJWPYC7b9l8) <br>
+[BALIZA. Hacth X Sedã 2°parte](https://www.youtube.com/watch?v=ND3PVrixp-g) <br>
 
 [APRENDA A FAZER BALIZA PERFEITA EM APENAS 3 MINUTOS! PASSO A PASSO!](https://www.youtube.com/watch?v=e5GklE4hJx8) <br>
 [APRENDA A FAZER BALIZA PERFEITA PASSO A PASSO!](https://www.youtube.com/watch?v=21dT9GqVS6g) <br>
@@ -23,9 +35,6 @@
 [Como estacionar carro grande - Parte 2](https://www.youtube.com/shorts/fMym5kSKRbc) <br>
 [Como estacionar de ré sem erros](https://www.youtube.com/shorts/P41wxBcbqX4) <br>
 [Aprenda o jeito mais fácil e seguro de estacionar em vagas de supermercado!](https://www.youtube.com/watch?v=sj-bpA8SXqY) <br>
-
-[BALIZA. Hacth X Sedã 1°parte](https://www.youtube.com/watch?v=DJWPYC7b9l8) <br>
-[BALIZA. Hacth X Sedã 2°parte](https://www.youtube.com/watch?v=ND3PVrixp-g) <br>
 
 [Como fazer baliza - 3 Pontos](https://www.youtube.com/shorts/cQw63B5osMM) - Carro grande <br>
 [Dica para estacionar - 1](https://www.youtube.com/shorts/ibyKf8O8AbA) <br>
@@ -38,13 +47,6 @@
 [Placas de estacionamento - 1 ](https://www.youtube.com/shorts/8QYgBGXlLmM) - [[BASE]] <br>
 [Placas de estacionamento - 2](https://www.youtube.com/shorts/Mte9Zx2MGbY) - [[BASE]] <br>
 [CUIDADO: NEM SEMPRE PODE ESTACIONAR NO RECUO](https://www.youtube.com/watch?v=Sr4Gj9R7xEM) <br>
-[Como estacionar em vagas em frente de estabelecimento comercial](https://www.youtube.com/watch?v=yoBTBVLmRKw) <br>
-
-[Como estacionar de RÉ - Técnica 1](https://www.youtube.com/shorts/FAxmIfzrL74) <br>
-[Como estacionar de RÉ - Técnica 2](https://www.youtube.com/shorts/yp36maM1SiE) <br>
-[APRENDA A ESTACIONAR DE RÉ](https://www.youtube.com/shorts/bqHXGQv83So) <br>
-[APRENDA A ESTACIONAR DE RÉ EM SHOPPING E SUPERMERCADOS! - Técnica 1](https://www.youtube.com/watch?v=DXG9oyoQbtU&t=34s) - [[BASE]] <br>
-[APRENDA A ESTACIONAR DE RÉ EM SHOPPING E SUPERMERCADOS! - Técnica 2](https://www.youtube.com/watch?v=To363v1AA2M) - [[BASE]] <br>
 
 **Freio de mão**
 
