@@ -55,6 +55,14 @@
 [Sair de uma ladeira usando freio de mão](https://www.youtube.com/shorts/y2phaSoGZf4) <br>
 [Sair da baliza em descida usando freio de mão](https://www.youtube.com/watch?v=aZOobDolufA) - [[BASE]] <br>
 
+**Noções de espaço**
+
+[Noções de espço entre carros e ruas](https://www.youtube.com/shorts/BbfOotbSPEg) <br>
+[3 DICAS PARA APRENDER NOÇÃO DE ESPAÇO PARA DIRIGIR](https://www.youtube.com/watch?v=2zknCnd5zBg) <br>
+[Distancia segura lateral](https://www.youtube.com/shorts/8-5gUujyREk) <br>
+[Noções de espaço na VIA](https://www.youtube.com/shorts/L_uD06uxSuI) <br>
+[macete noção de espaço](https://www.youtube.com/shorts/Pe15ThwzyxQ) <br>
+
 **Rodovia**
 
 [AULA DE COMO DIRIGIR NA RODOVIA MUITAS DICAS E APRENDIZAGEM](https://www.youtube.com/watch?v=_RdHy2Dy6zc) <br>
@@ -66,6 +74,8 @@
 [COMO DIRIGIR NA RODOVIA PELA PRIMEIRA VEZ (DICAS)](https://www.youtube.com/watch?v=BE_7Qyq4rGk) <br>
 [5 DICAS IMPORTANTES QUE APRENDI DIRIGINDO NA ESTRADA!](https://www.youtube.com/watch?v=99eymsAYUq8) <br>
 [DICAS TÉCNICAS PARA DIRIGIR NA RODOVIA NA VISÃO DO MOTORISTA](https://www.youtube.com/watch?v=iD3vqi1iB1o) <br>
+
+
 
 
 
