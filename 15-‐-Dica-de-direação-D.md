@@ -5,6 +5,13 @@
 [Saindo de Criuva ate a Villa Dei Troni](https://www.youtube.com/watch?v=s8Y5QK8On7o) <br>
 [Marcopolo G7 IVECO](https://www.youtube.com/watch?v=P6k6Ik3ccmo) <br>
 [Treinamento em curvas, valetas e ruas estreitas](https://www.youtube.com/watch?v=Autvs3T4uAo) <br>
+[Dicas de como encostar o veículo de frente ao meio fio](https://www.youtube.com/watch?v=FLU0DhCE_HU&t=20s) <br>
+
+**Curvas/Conversões**
+
+[Dicas de conversões e curvas com ônibus](https://www.youtube.com/watch?v=P3KzfwtNinw) <br>
+[COMO FAZER CURVAS COM ÔNIBUS PERFEITAMENTE](https://www.youtube.com/watch?v=c_RDRr-O8NM) <br>
+
 [FAZENDO CURVAS COM O ÔNIBUS AUTO ESCOLA | ESQUERDA E DIREITA](https://www.youtube.com/watch?v=0UwodQxG70g) - [[BASE]]  <br>
 
 **Baliza**
