@@ -7,7 +7,7 @@
 [APRENDA A DIRIGIR NO TRÂNSITO PESADO!](https://www.youtube.com/watch?v=x-NgeeRyTmM) <br>
 [SAIR DA LADEIRA USANDO O FREIO DE MÃO](https://www.youtube.com/shorts/fgm1T0VDmNQ) - [[BASE]] <br>
 
-**Segurança**
+**Segurança/Freio**
 
 [AUTOESCOLA - O QU É FREIO MOTOR? QUANDO DEVO UTILIZAR?](https://www.youtube.com/watch?v=VG3rxSkzbkw) - Freio motor - [[BASE]] <br>
 [Descer Serra Sem Medo: Dicas de Freio Motor e Segurança](https://www.youtube.com/watch?v=EOg9O1Q1vgQ) - Freio motor - [[BASE]] <br>
