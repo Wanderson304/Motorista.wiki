@@ -13,3 +13,8 @@
 [Dicas de baliza com ônibus](https://www.youtube.com/watch?v=NIhOCFicC1E) <br>
 [Dicas de como encostar o veículo de frente ao meio fio](https://www.youtube.com/watch?v=FLU0DhCE_HU) <br>
 [Como estacionar o articulado no ponto de parada ( de ônibus)](https://www.youtube.com/watch?v=exILDugYJYw) <br>
+
+**Noção de espaço**
+
+
+[COMO EVITAR BATER NOS CARROS COM O CANTO DA CARROCERIA DO ÔNIBUS](https://www.youtube.com/watch?v=ua6g9L3BCnY) <br>
