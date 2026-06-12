@@ -5,7 +5,7 @@
 [Saindo de Criuva ate a Villa Dei Troni](https://www.youtube.com/watch?v=s8Y5QK8On7o) <br>
 [Marcopolo G7 IVECO](https://www.youtube.com/watch?v=P6k6Ik3ccmo) <br>
 [Treinamento em curvas, valetas e ruas estreitas](https://www.youtube.com/watch?v=Autvs3T4uAo) <br>
-[FAZENDO CURVAS COM O ÔNIBUS AUTO ESCOLA](https://www.youtube.com/watch?v=0UwodQxG70g) - [[BASE]]  <br>
+[FAZENDO CURVAS COM O ÔNIBUS AUTO ESCOLA | ESQUERDA E DIREITA](https://www.youtube.com/watch?v=0UwodQxG70g) - [[BASE]]  <br>
 
 **Baliza**
 
