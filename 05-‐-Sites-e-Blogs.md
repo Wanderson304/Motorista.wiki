@@ -9,6 +9,7 @@
 [Auto Escola em Minutos](https://www.youtube.com/@AutoEscolaemMinutos) - Simulados e Cursos <br>
 [Plantão do busão](https://www.youtube.com/@plantaodobusao) - Dicas do dia a dia - [[BASE]] <br>
 [Gustavo Campos Motorista](https://www.youtube.com/@GustavoCamposMotorista) - Dicas do dia a dia Ônibus rodoviário - [[BASE]] <br>
+[Israel Drive](https://www.youtube.com/@israeldrive/videos) - Dicas do dia a dia Ônibus rodoviário - [[BASE]] <br>
 
 **Carros Pequenos**
 
