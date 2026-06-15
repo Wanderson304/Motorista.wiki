@@ -10,6 +10,7 @@
 [Plantão do busão](https://www.youtube.com/@plantaodobusao) - Dicas do dia a dia - [[BASE]] <br>
 [Gustavo Campos Motorista](https://www.youtube.com/@GustavoCamposMotorista) - Dicas do dia a dia Ônibus rodoviário - [[BASE]] <br>
 [Israel Drive](https://www.youtube.com/@israeldrive/videos) - Dicas do dia a dia Ônibus rodoviário - [[BASE]] <br>
+[Silvanio Motorista](https://www.youtube.com/@SilvanioMotorista) - Dicas do dia a dia Ônibus rodoviário e fretado - [[BASE]] <br>
 
 **Carros Pequenos**
 
