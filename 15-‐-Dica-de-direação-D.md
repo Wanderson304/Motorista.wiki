@@ -1,5 +1,7 @@
 **Dica de direação D**
 
+Associado a [Teste Detran](https://github.com/Wanderson304/Motorista/wiki/06-%E2%80%90-Teste-Detran) <br>
+
 [Check-List para sair de Viagem](https://www.youtube.com/watch?v=kj1zyhtfizs) - [[BASE]] <br>
 [Como dirigir ônibus, vídeo simplificando tudo - Marcopolo Andare Class](https://www.youtube.com/watch?v=edPAFtFyhy8) - [[BASE]] <br>
 [Saindo de Criuva ate a Villa Dei Troni](https://www.youtube.com/watch?v=s8Y5QK8On7o) <br>
