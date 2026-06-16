@@ -5,7 +5,7 @@
 [PRE EXAME DE ÔNIBUS TREINAMENTO AUTOESCOLA](https://www.youtube.com/watch?v=rykYVVlAaNc) <br>
 [DICAS SOBRE COMO FAZER UM TESTE DE DIREÇÃO EM ÔNIBUS](https://www.youtube.com/watch?v=r7wEmO16_wM) <br>
 [O que mais reprova nos exames de direção categoria D](https://www.youtube.com/watch?v=IQO4MzLzjHs) <br>
-
+[5 MAIORES ERROS ELIMINATORIOS DA CATEGORIA D](https://www.youtube.com/watch?v=o5NslpSLW5Y) <br>
 
 **Dicas de pilotagem - Aulas***
 
