@@ -17,6 +17,7 @@
 
 [Como estacionar carro grande](https://www.youtube.com/shorts/M4cavOe0SPA) <br>
 [Como estacionar em vagas em frente de estabelecimento comercial](https://www.youtube.com/watch?v=yoBTBVLmRKw) <br>
+[Estacionar de RÉ](https://www.youtube.com/shorts/Og1RmZT1LM8) - [[BASE]] <br>
 
 [Como estacionar de RÉ - Técnica 1](https://www.youtube.com/shorts/FAxmIfzrL74) <br>
 [Como estacionar de RÉ - Técnica 2](https://www.youtube.com/shorts/yp36maM1SiE) <br>
