@@ -1,5 +1,7 @@
 **Teste Detran**
 
+Associado a [Dica de direa D](https://github.com/Wanderson304/Motorista/wiki/15-%E2%80%90-Dica-de-direa%C3%A7%C3%A3o-D) <br>
+
 [Vídeo parte 3 - Dicas para passar no exame](https://www.youtube.com/watch?v=CmHa7QKn3k8) - [[BASE]] - Checklist <br>
 [O QUE MAIS REPROVA NO EXAME DE DIREÇÃO CATEGORIA D! O QUE É MAIS COBRADO NO EXAME?](https://www.youtube.com/watch?v=Y4-veCkWXlE) <br>
 [PRE EXAME DE ÔNIBUS TREINAMENTO AUTOESCOLA](https://www.youtube.com/watch?v=rykYVVlAaNc) <br>
