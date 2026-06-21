@@ -11,3 +11,6 @@ _**Empresas**_
 
 [NEXT Mobilidade](https://corredorabd.nextmobilidade.com.br/) - Corredor Metropolitano ABD <br>
 
+_**Sites de vagas**_
+
+[Alo motorista](https://www.alomotorista.blog.br/) <br>
