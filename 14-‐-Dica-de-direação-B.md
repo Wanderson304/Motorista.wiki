@@ -85,6 +85,7 @@
 [Dica: Como dirigir carro automático pela primeira vez. Passo a Passo.](https://www.youtube.com/watch?v=SSwAafcJEPQ) <br>
 [Como dirigir carro automático NA PRÁTICA](https://www.youtube.com/watch?v=Cb7EdQ8dgzQ) <br>
 [Como DESCER SERRA com CAMBIO AUTOMÁTICO - Evite Superaquecimento dos FREIOS](https://www.youtube.com/watch?v=deHQ-u4S7Zo) <br>
+[DESCER A SERRA COM CAMBIO AUTOMATICO DA MANEIRA CERTA, AUTOMATIZADO OU CVT](https://www.youtube.com/watch?v=4k1uugdVDnU) <br>
 
 
 
