@@ -80,6 +80,11 @@
 [5 DICAS IMPORTANTES QUE APRENDI DIRIGINDO NA ESTRADA!](https://www.youtube.com/watch?v=99eymsAYUq8) <br>
 [DICAS TÉCNICAS PARA DIRIGIR NA RODOVIA NA VISÃO DO MOTORISTA](https://www.youtube.com/watch?v=iD3vqi1iB1o) <br>
 
+**Cambio Automático**
+
+[Dica: Como dirigir carro automático pela primeira vez. Passo a Passo.](https://www.youtube.com/watch?v=SSwAafcJEPQ) <br>
+[Como dirigir carro automático NA PRÁTICA](https://www.youtube.com/watch?v=Cb7EdQ8dgzQ) <br>
+[Como DESCER SERRA com CAMBIO AUTOMÁTICO - Evite Superaquecimento dos FREIOS](https://www.youtube.com/watch?v=deHQ-u4S7Zo) <br>
 
 
 
