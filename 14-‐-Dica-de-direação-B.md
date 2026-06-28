@@ -1,5 +1,6 @@
 **Dica de direção B**
 
+[Forma correta de sair com um carro](https://www.youtube.com/shorts/E0yt8OnXwpI) - [[BASE]] <br>
 [Desafio SP: Como Dirigir em São Paulo sem se Perder!](https://www.youtube.com/watch?v=1bncw-S7nhI) - [[BASE]] <br>
 [DIRIGINDO NO TRÂNSITO NOS MÍNIMOS DETALHES! DICAS PARA RECEM HABILITADOS!](https://www.youtube.com/watch?v=0oWQTSn-L8Q) - [[BASE]] <br>
 [COMO DIRIGIR EM GRANDES AVENIDAS](https://www.youtube.com/watch?v=NxaXf5ax4SY) <br>
