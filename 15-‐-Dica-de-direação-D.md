@@ -24,6 +24,7 @@ Associado a [Teste Detran](https://github.com/Wanderson304/Motorista/wiki/06-%E2
 [Dicas de como encostar o veículo de frente ao meio fio](https://www.youtube.com/watch?v=FLU0DhCE_HU) <br>
 [Como estacionar o articulado no ponto de parada ( de ônibus)](https://www.youtube.com/watch?v=exILDugYJYw) <br>
 [COMO FAZER BALIZA DE ÔNIBUS PELA PRIMEIRA VEZ](https://www.youtube.com/watch?v=lJoM6p0DcZ4) - [[BASE]] <br>
+[Dica de baliza - Método funcional](https://www.instagram.com/reel/DZFrHupKKqR/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==) <br>
 
 **Noção de espaço**
 
