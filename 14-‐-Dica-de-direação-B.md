@@ -16,7 +16,8 @@
 
 **Baliza**
 
-[Como estacionar carro de frente](https://www.instagram.com/reel/DbO3tHkiiYT/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==) <br>
+[Como estacionar carro de frente I](https://www.instagram.com/reel/DbOe_emsIKC/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==?) - [[Base]] <br>
+[Como estacionar carro de frente II](https://www.instagram.com/reel/DbO3tHkiiYT/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==) - [[Base]] <br>
 [Como estacionar em vagas em frente de estabelecimento comercial](https://www.youtube.com/watch?v=yoBTBVLmRKw) <br>
 [Como estacionar carro grande](https://www.youtube.com/shorts/M4cavOe0SPA) <br>
 [Estacionar de RÉ](https://www.youtube.com/shorts/Og1RmZT1LM8) - [[BASE]] <br>
