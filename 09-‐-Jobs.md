@@ -13,4 +13,5 @@ _**Empresas**_
 
 _**Sites de vagas**_
 
+[Clube do Motorista](https://www.instagram.com/portalclubedomotorista/?hl=pt-br) - [[Muitas vagas]] <br>
 [Alo motorista](https://www.alomotorista.blog.br/) <br>
