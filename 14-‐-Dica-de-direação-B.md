@@ -8,6 +8,7 @@
 [APRENDA A DIRIGIR NO TRÂNSITO PESADO!](https://www.youtube.com/watch?v=x-NgeeRyTmM) <br>
 [SAIR DA LADEIRA USANDO O FREIO DE MÃO](https://www.youtube.com/shorts/fgm1T0VDmNQ) - [[BASE]] <br>
 [DICAS TÉCNICAS PARA PRIMEIRA VEZ NO TRÂNSITO INTENSO](https://www.youtube.com/watch?v=mBtXc8Sgw2Y) - [[BASE]] <br>
+[Primeira vez na avenida: os erros que você NÃO pode cometer](https://www.youtube.com/watch?v=jjZSehlALlE) <br>
 
 **Segurança/Freio**
 
