@@ -8,6 +8,7 @@ Associado a [Teste Detran](https://github.com/Wanderson304/Motorista/wiki/06-%E2
 [Marcopolo G7 IVECO](https://www.youtube.com/watch?v=P6k6Ik3ccmo) <br>
 [Treinamento em curvas, valetas e ruas estreitas](https://www.youtube.com/watch?v=Autvs3T4uAo) <br>
 [Dicas de como encostar o veículo de frente ao meio fio](https://www.youtube.com/watch?v=FLU0DhCE_HU&t=20s) <br>
+[Como usar maneco freio a ar/ Freio estacionário](https://www.youtube.com/shorts/Gc9HG1MtcIc) - [[BASE]] <br>
 
 **Curvas/Conversões**
 
