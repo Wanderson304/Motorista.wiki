@@ -35,6 +35,7 @@
 
 [BALIZA. Hacth X Sedã 1°parte](https://www.youtube.com/watch?v=DJWPYC7b9l8) <br>
 [BALIZA. Hacth X Sedã 2°parte](https://www.youtube.com/watch?v=ND3PVrixp-g) <br>
+[Como estacionar entre 2 carros](https://www.youtube.com/shorts/fddk1VCVwM0) - [[BASE]] <br>
 
 [APRENDA A FAZER BALIZA PERFEITA EM APENAS 3 MINUTOS! PASSO A PASSO!](https://www.youtube.com/watch?v=e5GklE4hJx8) <br>
 [APRENDA A FAZER BALIZA PERFEITA PASSO A PASSO!](https://www.youtube.com/watch?v=21dT9GqVS6g) <br>
