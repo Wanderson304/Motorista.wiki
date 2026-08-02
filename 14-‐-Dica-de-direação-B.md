@@ -8,7 +8,6 @@
 [APRENDA A DIRIGIR NO TRÂNSITO PESADO!](https://www.youtube.com/watch?v=x-NgeeRyTmM) <br>
 [SAIR DA LADEIRA USANDO O FREIO DE MÃO](https://www.youtube.com/shorts/fgm1T0VDmNQ) - [[BASE]] <br>
 [DICAS TÉCNICAS PARA PRIMEIRA VEZ NO TRÂNSITO INTENSO](https://www.youtube.com/watch?v=mBtXc8Sgw2Y) - [[BASE]] <br>
-[Primeira vez na avenida: os erros que você NÃO pode cometer](https://www.youtube.com/watch?v=jjZSehlALlE) - [[BASE]] <br>
 
 **Segurança/Freio**
 
@@ -76,6 +75,7 @@
 [AULA DE COMO DIRIGIR NA RODOVIA MUITAS DICAS E APRENDIZAGEM](https://www.youtube.com/watch?v=_RdHy2Dy6zc) <br>
 [Noção de espaço ao dirigir](https://www.youtube.com/shorts/bhtHI2akug4) <br>
 [APRENDA A DIRIGIR NA ESTRADA COM ESSAS DICAS!](https://www.youtube.com/watch?v=P_8wGlne95s) <br>
+[Primeira vez na avenida: os erros que você NÃO pode cometer](https://www.youtube.com/watch?v=jjZSehlALlE) - [[BASE]] <br>
 
 [Como funciona a sinalização das rodovias](https://www.youtube.com/watch?v=TUBH2JDT-rI) <br>
 [Como entrar na rodovia](https://www.youtube.com/shorts/KLyTrNbvJ_U) <br>
