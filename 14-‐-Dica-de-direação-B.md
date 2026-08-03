@@ -11,6 +11,7 @@
 
 **Segurança/Freio**
 
+[Forma correta de puxar o freio de mão](https://www.instagram.com/reel/DblJ4M_h2_4/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==) <br>
 [AUTOESCOLA - O QU É FREIO MOTOR? QUANDO DEVO UTILIZAR?](https://www.youtube.com/watch?v=VG3rxSkzbkw) - Freio motor - [[BASE]] <br>
 [Descer Serra Sem Medo: Dicas de Freio Motor e Segurança](https://www.youtube.com/watch?v=EOg9O1Q1vgQ) - Freio motor - [[BASE]] <br>
 [SUBIR E DESCER UMA SERRA DIRIGINDO DICAS IMPORTANTES](https://www.youtube.com/watch?v=qXYJOO-2HRE) - Freio motor - [[BASE]] <br>
