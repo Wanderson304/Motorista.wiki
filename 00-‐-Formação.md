@@ -39,7 +39,7 @@ Status: ❌ ⏳ ✔️
 04 - Especialização Prática em Transporte de Passageiros<br> 
 
 - Etapa 2 - [Curso prático de aperfeiçoamento em Transporte de Passageiros](https://autoescolatecnica.com.br/cursos-servicos/aulas-de-aperfeicoamento) <br>
-**Obs.** Procure uma escola que ofereça cursos/aulas de aperfeiçoamento próximo de você.
+**Obs.** Procure uma escola que ofereça cursos/aulas de aperfeiçoamento em ônibus G7 OU G8 próximo de você.
 
 05 - Buscar vagas de emprego <br> 
 
