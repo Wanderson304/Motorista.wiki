@@ -1,4 +1,4 @@
-*8Geral**
+**Geral**
 
 **Onibus modelo Marcopolo G8**
 
