@@ -2,7 +2,8 @@
 
 **Onibus modelo Marcopolo G8**
 
-[Manuais](https://onibus.marcopolo.com.br/central-de-downloads?name=&product=any&type=manuais) <br>
+[Manuais - G7](https://onibus.marcopolo.com.br/central-de-downloads?name=&product=any&type=manuais) <br>
+[Manuais - G8](https://www.slideshare.net/slideshow/00-manual-sempre-a-mo-g7-e-urbanopdf/254207900) <br>
 
 [COMO É DIRIGIR O NOVO MARCOPOLO G8 DA TOCANTINS TRANSPORTES](https://www.youtube.com/watch?v=XN1xaRIJyBs) <br>
 [Marcopolo G8 - Todos os botões do painel e Multimídia em detalhes](https://www.youtube.com/watch?v=X1FzxSCbqAI) <br>
