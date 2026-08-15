@@ -10,6 +10,7 @@
 [Tudo sobre funcionalidades do painel Marcopolo G8!](https://www.youtube.com/watch?v=0FCYOE3aU28) <br>
 [Para que serve cada botão no painel do Marcopolo G8 1800 DD](https://www.youtube.com/watch?v=aIe1uejPUAM) <br>
 [Avaliação | Novo Marcopolo G8 1800 DD Volvo | Curiosidade Automotiva](https://www.youtube.com/watch?v=ASs8rn_f3XU) <br>
+[G7 1200 Scania - Dicas de condução](https://www.youtube.com/watch?v=Dnk9LCxlYxA) <br>
 
 **Painel**
 
