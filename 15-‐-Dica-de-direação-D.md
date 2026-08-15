@@ -9,6 +9,8 @@ Associado a [Teste Detran](https://github.com/Wanderson304/Motorista/wiki/06-%E2
 [Treinamento em curvas, valetas e ruas estreitas](https://www.youtube.com/watch?v=Autvs3T4uAo) <br>
 [Dicas de como encostar o veículo de frente ao meio fio](https://www.youtube.com/watch?v=FLU0DhCE_HU&t=20s) <br>
 [Como usar maneco freio a ar/ Freio estacionário](https://www.youtube.com/shorts/Gc9HG1MtcIc) - Para baixo desativa - [[BASE]] <br>
+[Macetes do Scania: O Básico que Todo Motorista Precisa Saber](https://www.youtube.com/watch?v=FNOtUh2HGck)  - [[BASE]] <br>
+[DICAS PRA FAZER O TESTE EM ONIBUS SCANIA RODOVIÁRIO!!!](https://www.youtube.com/watch?v=wyZWjb61_6Q&t=54s) - [[BASE]] <br>
 
 **Curvas/Conversões**
 
