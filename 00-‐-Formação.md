@@ -36,7 +36,7 @@ Status: ❌ ⏳ ✔️
 - Etapa 4 - [Direção Defensiva: Transporte de Pessoas](https://www.institutotreni.com.br/cursos/curso-direcao-defensiva:-transporte-de-pessoas) - ❌ <br>
 - Etapa 5 - [Noções de direção segura para motoristas de ônibus](https://digital.sestsenat.org.br/cursos/nocoes-de-direcao-segura-para-motoristas-de-onibus) - ❌ <br>
 
-[[OBS. Até aqui já pode procurar vagas manobrista de ônibus ou motorista]] - ❌ <br>
+[[OBS. Até aqui já pode procurar vagas manobrista de ônibus]] - ❌ <br>
 
 04 - Especialização Prática em Transporte de Passageiros<br> 
 
