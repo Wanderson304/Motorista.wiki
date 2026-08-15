@@ -56,4 +56,9 @@ Tipo: Rodoviário
 
 ============================================================================== <br>
 
- 
+**Scania EURO 6**
+
+[MANUAL]() <br>
+
+[Macetes do Scania: O Básico que Todo Motorista Precisa Saber](https://www.youtube.com/watch?v=FNOtUh2HGck) <br>
+[DICAS PRA FAZER O TESTE EM ONIBUS SCANIA RODOVIÁRIO!!!](https://www.youtube.com/watch?v=wyZWjb61_6Q&t=54s) <br>
