@@ -35,6 +35,7 @@ Status: ❌ ⏳ ✔️
 - Etapa 3 - [Curso de direção defenciva](https://motoristamestre.com.br/curso-de-direcao-defensiva/) - ❌ <br>
 - Etapa 4 - [Direção Defensiva: Transporte de Pessoas](https://www.institutotreni.com.br/cursos/curso-direcao-defensiva:-transporte-de-pessoas) - ❌ <br>
 - Etapa 5 - [Noções de direção segura para motoristas de ônibus](https://digital.sestsenat.org.br/cursos/nocoes-de-direcao-segura-para-motoristas-de-onibus) - ❌ <br>
+- Etapa 6 - [Curso de primeiros socorros](https://motoristamestre.com.br/curso-de-primeiros-socorros/) - ❌ <br>
 
 [[OBS. Até aqui já pode procurar vagas manobrista de ônibus]] - ❌ <br>
 
