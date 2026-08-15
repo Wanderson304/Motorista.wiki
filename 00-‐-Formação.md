@@ -18,7 +18,7 @@ Status: ❌ ⏳ ✔️
 - Etapa 5 - Agende e realize a prova prática - ✔️ <br>
 - Etapa 6 - Acompanhe a emissão da sua CNH - ⏳ <br>
 
-02 - Incluir/solicitar EAR na CNH 
+02 - Incluir/solicitar EAR na CNH - ✔️ <br>
 
 [DOCUMENTAÇÃO DAS ETAPAS](https://www.poupatempo.sp.gov.br/carta/8F78A714-834C-4B4F-971F-98BE9AB0A084) <br>
 
