@@ -31,10 +31,12 @@ Status: ❌ ⏳ ✔️
 
 - Etapa 1 - [Mecânica Básica de veículos pesados/onibus](https://github.com/Wanderson304/Motorista/wiki/10-%E2%80%90-Mecanica-%E2%80%90-Carro-grande) - ❌ <br>
 - Etapa 2 - [Transporte Coletivo](https://github.com/Wanderson304/Motorista/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-Transporte-coletivo) - ❌ <br>
-- Etapa 3 - [Direção Defensiva: Transporte de Pessoas](https://www.institutotreni.com.br/cursos/curso-direcao-defensiva:-transporte-de-pessoas) - ❌ <br>
-- Etapa 4 - [Noções de direção segura para motoristas de ônibus](https://digital.sestsenat.org.br/cursos/nocoes-de-direcao-segura-para-motoristas-de-onibus) - ❌ <br>
 
-[[OBS. Até aqui já pode procurar vagas manobrista de ônibus ou motorista]] ❌ <br>
+- Etapa 3 - [Curso de direção defenciva](https://motoristamestre.com.br/curso-de-direcao-defensiva/) - ❌ <br>
+- Etapa 4 - [Direção Defensiva: Transporte de Pessoas](https://www.institutotreni.com.br/cursos/curso-direcao-defensiva:-transporte-de-pessoas) - ❌ <br>
+- Etapa 5 - [Noções de direção segura para motoristas de ônibus](https://digital.sestsenat.org.br/cursos/nocoes-de-direcao-segura-para-motoristas-de-onibus) - ❌ <br>
+
+[[OBS. Até aqui já pode procurar vagas manobrista de ônibus ou motorista]] - ❌ <br>
 
 04 - Especialização Prática em Transporte de Passageiros<br> 
 
