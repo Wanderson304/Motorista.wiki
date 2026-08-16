@@ -2,6 +2,7 @@
 
 Associado a [Teste Detran](https://github.com/Wanderson304/Motorista/wiki/06-%E2%80%90-Teste-Detran) <br>
 
+[E-book direção defensiva](https://hotmart.com/pt-br/marketplace/produtos/seja-o-melhor-motorista-direcao-defensiva/G92121509T?_hi=eyJjaWQiOiIxNzQ3Nzc3MjIzNDg2MzA1NDM4ODc4NzEyMTk0MzAwIiwiYmlkIjoiMTc0Nzc3NzIyMzQ4NjMwNTQzODg3ODcxMjE5NDMwMCIsInNpZCI6ImEyZGVlMDdkZDFmNTRjZDNiYjM4YTYyNmFjMTY2NjlhIn0=.1786845779495) <br>
 [Check-List para sair de Viagem](https://www.youtube.com/watch?v=kj1zyhtfizs) - [[BASE]] <br>
 [Como dirigir ônibus, vídeo simplificando tudo - Marcopolo Andare Class](https://www.youtube.com/watch?v=edPAFtFyhy8) - [[BASE]] <br>
 [Saindo de Criuva ate a Villa Dei Troni](https://www.youtube.com/watch?v=s8Y5QK8On7o) <br>
