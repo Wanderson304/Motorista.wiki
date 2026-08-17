@@ -18,6 +18,7 @@
 
 **Sinalização Horizontal e faixas**
 
+[Regras de faixas e utrapssagem](https://www.instagram.com/p/DbgBqSOHILF/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==) - [[BASE]] <br>
 [Entendendo a sinalização Horizontal](https://www.youtube.com/shorts/7qL6uDkyqSc) <br>
 [Sinalização Horizontal Macas e Linhas na Pista](https://www.youtube.com/watch?v=C2SlsO9Vpyw) <br>
 [APRENDA FÁCIL SINALIZAÇÃO HORIZONTAL DE TRÂNSITO](https://www.youtube.com/watch?v=sA_VfLj8WN8) <br>
