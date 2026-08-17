@@ -74,6 +74,7 @@
 
 **Rodovia**
 
+[Regras de faixas e utrapssagem](https://www.instagram.com/p/DbgBqSOHILF/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==) - [[BASE]] <br>
 [AULA DE COMO DIRIGIR NA RODOVIA MUITAS DICAS E APRENDIZAGEM](https://www.youtube.com/watch?v=_RdHy2Dy6zc) <br>
 [Noção de espaço ao dirigir](https://www.youtube.com/shorts/bhtHI2akug4) <br>
 [APRENDA A DIRIGIR NA ESTRADA COM ESSAS DICAS!](https://www.youtube.com/watch?v=P_8wGlne95s) <br>
