@@ -32,5 +32,12 @@ Associado a [Teste Detran](https://github.com/Wanderson304/Motorista/wiki/06-%E2
 
 **Noção de espaço**
 
-
 [COMO EVITAR BATER NOS CARROS COM O CANTO DA CARROCERIA DO ÔNIBUS](https://www.youtube.com/watch?v=ua6g9L3BCnY) <br>
+
+**Códigos de Pisca e Luzes**
+
+[Código de comunicação - Pisca e Luzes](https://www.youtube.com/shorts/NuYhNjIAhbg) - [[BASE]] <br>
+[Carro da frente com pisca da direita piscando 3 vezes - Avisdso que pode ultrapassar](https://www.youtube.com/shorts/TLRtIaO_mM0) <br>
+[Carro da frente com pisca da esquerda piscando 3 vezes - Avisdso que que não pode ultrapassar]() <br>
+[Farol alto e baixo continuo do motorista ao contrario- Aviso de perigo na estrada](https://www.youtube.com/shorts/7a_aLRBWZHc) <br>
+
