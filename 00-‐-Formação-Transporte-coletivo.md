@@ -6,7 +6,7 @@ Status: ❌ ⏳ ✔️
 - Etapa 1: <br>
      - [Curso Transporte coletivo - Opção 01](https://globaltruckcursos.com/transporte-coletivo-2/) - ❌ <br>
      - [Curso Transporte coletivo - Opção 02](https://www.amigaodaestrada.com.br/coletivo-de-passageiros) - ❌ <br>
-     - [Curso Parceirão do Motorista](https://www.instagram.com/parceiraodomotorista/?hl=pt-br) Mais barato - ❌ <br>
+     - [Curso Parceirão do Motorista](https://www.instagram.com/parceiraodomotorista/?hl=pt-br) - Mais barato - ❌ <br>
     
 - Etapa 2 - Prova teórica Transporte Coletivo no DETRAN Mauá - ❌ <br>
 
