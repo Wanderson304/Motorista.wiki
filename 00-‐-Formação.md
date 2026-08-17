@@ -31,7 +31,7 @@ Status: ❌ ⏳ ✔️
 
 - Etapa 1 - [Mecânica Básica de veículos pesados/onibus](https://github.com/Wanderson304/Motorista/wiki/10-%E2%80%90-Mecanica-%E2%80%90-Carro-grande) - ⏳ <br>
 - Etapa 2 - [Transporte Coletivo](https://github.com/Wanderson304/Motorista/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-Transporte-coletivo) - ❌ <br>
-- Etapa 3 - [Direção defensiva]() 
+- Etapa 3 - [Direção defensiva](https://github.com/Wanderson304/Motorista/wiki/18-%E2%80%90-Dire%C3%A7%C3%A3o-defensiva) - ❌ <br>
 - Etapa 4 - [Curso de primeiros socorros](https://motoristamestre.com.br/curso-de-primeiros-socorros/) - ❌ <br>
 
 [[OBS. Até aqui já pode procurar vagas manobrista de ônibus]] - ❌ <br>
