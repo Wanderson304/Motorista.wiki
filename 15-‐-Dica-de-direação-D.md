@@ -38,6 +38,7 @@ Associado a [Teste Detran](https://github.com/Wanderson304/Motorista/wiki/06-%E2
 
 [Código de comunicação - Pisca e Luzes](https://www.youtube.com/shorts/NuYhNjIAhbg) - [[BASE]] <br>
 [Sinais utilizados pelos caminhoneiros na estrada](https://www.youtube.com/shorts/GWkqxtmHPqo) - [[BASE]] <br>
+[Sinais d eultrapassagem](https://www.instagram.com/reel/DaOPQLZpilG/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==) - [[BASE]] <br>
 
 [Piscar o pisca alerta por duas vezes ou mais - Após uma ultrapassagem agradecimento na mesma faixa, aviso para o motorista atrás](https://www.youtube.com/shorts/rvvT59ewwNc) <br>
 
