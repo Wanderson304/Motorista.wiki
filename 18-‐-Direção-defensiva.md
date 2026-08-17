@@ -8,7 +8,9 @@
 
 **Onibus**
 
-????
+01 - [Curso de direção defenciva](https://motoristamestre.com.br/curso-de-direcao-defensiva/) - ❌ <br>
+02 - [Direção Defensiva: Transporte de Pessoas](https://www.institutotreni.com.br/cursos/curso-direcao-defensiva:-transporte-de-pessoas) - ❌ <br>
+03 - [Noções de direção segura para motoristas de ônibus](https://digital.sestsenat.org.br/cursos/nocoes-de-direcao-segura-para-motoristas-de-onibus) - ❌ <br>
 
 **Carro pequeno**
 
