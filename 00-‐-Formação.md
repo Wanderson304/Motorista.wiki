@@ -29,7 +29,7 @@ Status: ❌ ⏳ ✔️
 
 [DOCUMENTAÇÃO DAS ETAPAS](https://www.poupatempo.sp.gov.br/carta/75647A0E-23ED-4F04-B1EA-E7DBD4B669E9) <br>
 
-- Etapa 1 - [Mecânica Básica de veículos pesados/onibus](https://github.com/Wanderson304/Motorista/wiki/10-%E2%80%90-Mecanica-%E2%80%90-Carro-grande) - ❌ <br>
+- Etapa 1 - [Mecânica Básica de veículos pesados/onibus](https://github.com/Wanderson304/Motorista/wiki/10-%E2%80%90-Mecanica-%E2%80%90-Carro-grande) - ⏳ <br>
 - Etapa 2 - [Transporte Coletivo](https://github.com/Wanderson304/Motorista/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-Transporte-coletivo) - ❌ <br>
 
 - Etapa 3 - [Curso de direção defenciva](https://motoristamestre.com.br/curso-de-direcao-defensiva/) - ❌ <br>
