@@ -6,8 +6,6 @@
 [Manuais - G8](https://onibus.marcopolo.com.br/central-de-downloads?name=&product=any&type=manuais) <br>
 
 [Funções do painel multiplex da Marcopolo](https://www.youtube.com/watch?v=FewqxxpKDYE) <br>
-[DETALHES DO PAINEL DO NOVO ÔNIBUS SCANIA l K 440 IB8X2](https://www.youtube.com/watch?v=zvjU-gVBQFg) <br>
-
 [COMO É DIRIGIR O NOVO MARCOPOLO G8 DA TOCANTINS TRANSPORTES](https://www.youtube.com/watch?v=XN1xaRIJyBs) <br>
 [Marcopolo G8 - Todos os botões do painel e Multimídia em detalhes](https://www.youtube.com/watch?v=X1FzxSCbqAI) <br>
 [Tudo sobre funcionalidades do painel Marcopolo G8!](https://www.youtube.com/watch?v=0FCYOE3aU28) <br>
@@ -61,7 +59,7 @@ Tipo: Rodoviário
 
 ============================================================================== <br>
 
-**Scania EURO 6**
+**Scania**
 
 Obs: Dominar esse modelo
 
@@ -69,3 +67,5 @@ Obs: Dominar esse modelo
 
 [Macetes do Scania: O Básico que Todo Motorista Precisa Saber](https://www.youtube.com/watch?v=FNOtUh2HGck) <br>
 [DICAS PRA FAZER O TESTE EM ONIBUS SCANIA RODOVIÁRIO!!!](https://www.youtube.com/watch?v=wyZWjb61_6Q&t=54s) <br>
+[DETALHES DO PAINEL DO NOVO ÔNIBUS SCANIA l K 440 IB8X2](https://www.youtube.com/watch?v=zvjU-gVBQFg) <br>
+[DETALHES DO NOVO ÔNIBUS SCANIA K 440 IB8X2 O REI DA ESTRADA!!!](https://www.youtube.com/watch?v=npgHNmWQP90) <br>
