@@ -5,6 +5,9 @@
 [Manuais - G7](https://www.slideshare.net/slideshow/00-manual-sempre-a-mo-g7-e-urbanopdf/254207900) <br>
 [Manuais - G8](https://onibus.marcopolo.com.br/central-de-downloads?name=&product=any&type=manuais) <br>
 
+[Funções do painel multiplex da Marcopolo](https://www.youtube.com/watch?v=FewqxxpKDYE) <br>
+[DETALHES DO PAINEL DO NOVO ÔNIBUS SCANIA l K 440 IB8X2](https://www.youtube.com/watch?v=zvjU-gVBQFg) <br>
+
 [COMO É DIRIGIR O NOVO MARCOPOLO G8 DA TOCANTINS TRANSPORTES](https://www.youtube.com/watch?v=XN1xaRIJyBs) <br>
 [Marcopolo G8 - Todos os botões do painel e Multimídia em detalhes](https://www.youtube.com/watch?v=X1FzxSCbqAI) <br>
 [Tudo sobre funcionalidades do painel Marcopolo G8!](https://www.youtube.com/watch?v=0FCYOE3aU28) <br>
