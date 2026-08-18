@@ -69,3 +69,4 @@ Obs: Dominar esse modelo
 [DICAS PRA FAZER O TESTE EM ONIBUS SCANIA RODOVIÁRIO!!!](https://www.youtube.com/watch?v=wyZWjb61_6Q&t=54s) <br>
 [DETALHES DO PAINEL DO NOVO ÔNIBUS SCANIA l K 440 IB8X2](https://www.youtube.com/watch?v=zvjU-gVBQFg) <br>
 [DETALHES DO NOVO ÔNIBUS SCANIA K 440 IB8X2 O REI DA ESTRADA!!!](https://www.youtube.com/watch?v=npgHNmWQP90) <br>
+[CONFORT SHIFT | Scania | Câmbio Programado | Instrução de Operação](https://www.youtube.com/watch?v=7mhu4Yg0QFU) <br>
