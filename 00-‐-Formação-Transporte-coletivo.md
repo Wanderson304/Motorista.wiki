@@ -4,8 +4,8 @@ Status: ❌ ⏳ ✔️
 
 - Etapa 0 - [Conhecendo o transporte de cargas e de passageiros](https://digital.sestsenat.org.br/cursos/conhecendo-o-transporte-de-cargas-e-de-passageiros?gad_source=1&gad_campaignid=20755377757&gbraid=0AAAAAo_yUfaD6aVzFck3en1b79EITrJVq&gclid=Cj0KCQjw0JnRBhDJARIsALobnXY5evePwXAhoh-T1fok5rPORgBEqz_wuVEZvt3W4D_7spxjFgwuX-oaAjJPEALw_wcB) - ❌ <br>
 - Etapa 1: <br>
+     - [Curso Transporte coletivo - Inicial](https://www.youtube.com/watch?v=ovuGfaFZWRw&list=PLB_eJ7THGPnoJ8IbcUofEYGgR2TmjMUHV) - ❌ <br>
      - [Curso Transporte coletivo - Opção 01](https://globaltruckcursos.com/transporte-coletivo-2/) - ❌ <br>
-     - [Curso Transporte coletivo - Opção 02](https://www.amigaodaestrada.com.br/coletivo-de-passageiros) - ❌ <br>
      - [Curso Parceirão do Motorista](https://www.instagram.com/parceiraodomotorista/?hl=pt-br) - Mais barato - ❌ <br>
     
 - Etapa 2 - Prova teórica Transporte Coletivo no DETRAN Mauá - ❌ <br>
