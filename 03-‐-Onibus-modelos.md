@@ -48,7 +48,7 @@ Tipo: Rodoviário
 
 [MANUAL]() <br>
 
-[????]() <br>
+[Marcopolo G8 Paradiso 1200 2026 - Todos os botões do painel - EP 59/25](https://www.youtube.com/watch?v=FMdHlRduIxw&t=20s) <br>
 
 ============================================================================== <br>
 
@@ -57,7 +57,7 @@ Tipo: Rodoviário
 
 [MANUAL]() <br>
 
-[Marcopolo G8 Paradiso 1200 2026 - Todos os botões do painel - EP 59/25](https://www.youtube.com/watch?v=FMdHlRduIxw&t=20s) <br>
+????
 
 ============================================================================== <br>
 
