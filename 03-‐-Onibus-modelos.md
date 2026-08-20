@@ -49,6 +49,10 @@ Tipo: Rodoviário
 [MANUAL]() <br>
 
 [Marcopolo G8 Paradiso 1200 2026 - Todos os botões do painel - EP 59/25](https://www.youtube.com/watch?v=FMdHlRduIxw&t=20s) <br>
+[Marcopolo G8 - Todos os botões do painel e Multimídia em detalhes](https://www.youtube.com/watch?v=X1FzxSCbqAI&t=116s) <br>
+[CONHEÇA O NOVO MARCOPOLO PARADISO G8 1200 DA VIAÇÃO GARCIA EM DETALHES](https://www.youtube.com/watch?v=MLnIJlPq540) <br>
+[Marcopolo Paradiso G8 1200 Scania K370](https://www.youtube.com/shorts/drA-PwPGp6Q) <br>
+[Novos Ônibus 2026 Marcopolo Paradiso G8 1200 Scania K370](https://www.youtube.com/watch?v=ZXJoRBVxQ98) <br>
 
 ============================================================================== <br>
 
