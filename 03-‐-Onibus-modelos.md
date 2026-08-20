@@ -2,6 +2,8 @@
 
 **Onibus modelo Marcopolo G8**
 
+[[Obs:]] dominar o painel e funções do Marcopolo G8 Paradiso 1200 <br>
+
 [Manuais - G7](https://www.slideshare.net/slideshow/00-manual-sempre-a-mo-g7-e-urbanopdf/254207900) <br>
 [Manuais - G8](https://onibus.marcopolo.com.br/central-de-downloads?name=&product=any&type=manuais) <br>
 
