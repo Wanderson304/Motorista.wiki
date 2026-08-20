@@ -15,6 +15,7 @@ Obs. Após o curso realize alguns simulados ...
 **Simulados**
 
 [Coleção de simulados](https://www.youtube.com/watch?v=QFsl8LnQu1Y&list=PL2oQ2m4NQlZCEuzk-pYw2sZz-P0yb6_gJ) <br>
+[Coleção de simulados 2](https://www.youtube.com/watch?v=PGFWHQF-U3Y&list=PLuM2x-wjpsI2eB8rvk4u62y6LlGzlegFt) <br>
 
 **Outros**
 
