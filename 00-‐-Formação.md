@@ -16,7 +16,7 @@ Status: ❌ ⏳ ✔️
 - Etapa 2 - Solicite a mudança de categoria - ✔️ <br>
 - Etapa 4 - Curso Prático - ✔️ <br>
 - Etapa 5 - Agende e realize a prova prática - ✔️ <br>
-- Etapa 6 - Acompanhe a emissão da sua CNH - ⏳ <br>
+- Etapa 6 - Acompanhe a emissão da sua CNH - ✔️ <br>
 
 02 - Incluir/solicitar EAR na CNH - ✔️ <br>
 
