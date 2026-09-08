@@ -95,6 +95,10 @@
 [Como DESCER SERRA com CAMBIO AUTOMÁTICO - Evite Superaquecimento dos FREIOS](https://www.youtube.com/watch?v=deHQ-u4S7Zo) <br>
 [DESCER A SERRA COM CAMBIO AUTOMATICO DA MANEIRA CERTA, AUTOMATIZADO OU CVT](https://www.youtube.com/watch?v=4k1uugdVDnU) <br>
 
+**Anotações**
+
+<img width="447" height="597" alt="image" src="https://github.com/user-attachments/assets/71166f76-c570-4bbe-92be-614f33675fa9" />
+
 
 
 
